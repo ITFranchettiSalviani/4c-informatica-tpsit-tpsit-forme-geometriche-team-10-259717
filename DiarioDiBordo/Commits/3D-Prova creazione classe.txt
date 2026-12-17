@@ -1,0 +1,4 @@
+DESCRIZIONE:
+	Creazione di una classe chiamata prova.cs per testare il funzionamento e i passaggi.
+DATA:
+	14/12/26 **:**

@@ -1,0 +1,4 @@
+DESCRIZIONE:
+	Creazione del progetto C# tramite VisualStudio 2022 & successiva condivisione con il compagno di TEAM (Nicoletti Gabriele).
+DATA:
+	14/12/26 **:**
