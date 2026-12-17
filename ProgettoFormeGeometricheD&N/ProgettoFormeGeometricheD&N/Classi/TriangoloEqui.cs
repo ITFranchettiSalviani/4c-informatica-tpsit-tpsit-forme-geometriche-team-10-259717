@@ -8,15 +8,17 @@ namespace ProgettoFormeGeometricheD_N.Classi
 {
     internal class TriangoloEqui : FormaGeometricaRegolareSP
     {
-        public override int calcolaPerimetro()
+        public TriangoloEqui(double lato)
         {
-            int misura = 0;
-            return misura;
+            this.lunghezza = lato;
         }
-        public override int calcolaArea()
+        public override double calcolaPerimetro()
         {
-            int misura = 0;
-            return misura;
+            return this.lunghezza * 3;
+        }
+        public override double calcolaArea()
+        {
+            return (Math.Sqrt(3) / 4) * this.lunghezza * this.lunghezza;
         }
     }
 }

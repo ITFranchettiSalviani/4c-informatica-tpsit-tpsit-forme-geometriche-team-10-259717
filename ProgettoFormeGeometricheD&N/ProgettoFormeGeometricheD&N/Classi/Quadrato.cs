@@ -9,15 +9,17 @@ namespace ProgettoFormeGeometricheD_N.Classi
 {
     internal class Quadrato : FormaGeometricaRegolareSP
     {
-        public override int calcolaPerimetro()
+        public Quadrato(double lato)
         {
-            int misura = 0;
-            return misura;
+            this.lunghezza = lato;
         }
-        public override int calcolaArea()
+        public override double calcolaPerimetro()
         {
-            int misura = 0;
-            return misura;
+            return this.lunghezza * 4;
+        }
+        public override double calcolaArea()
+        {
+            return this.lunghezza * this.lunghezza;
         }
     }
 }

@@ -8,16 +8,18 @@ namespace ProgettoFormeGeometricheD_N.Classi
 {
     internal class Cerchio : FormaGeometricaRegolareSP
     {
-
-        public override int calcolaPerimetro()
+        public Cerchio(double lato)
         {
-            int misura = 0;
-            return misura;
+            this.lunghezza = lato;
         }
-        public override int calcolaArea()
+
+        public override double calcolaPerimetro()
         {
-            int misura = 0;
-            return misura;
+            return 2 * Math.PI * this.lunghezza;
+        }
+        public override double calcolaArea()
+        {
+            return Math.PI * this.lunghezza * this.lunghezza;
         }
     }
 }

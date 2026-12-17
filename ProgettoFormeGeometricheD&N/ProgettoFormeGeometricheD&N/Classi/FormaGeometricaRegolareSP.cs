@@ -8,12 +8,12 @@ namespace ProgettoFormeGeometricheD_N.Classi
 {
     internal abstract class FormaGeometricaRegolareSP
     {
-        private int lunghezza;
+        protected double lunghezza;
 
         //costruttore default
 
-        public abstract int calcolaPerimetro();
-        public abstract int calcolaArea();
+        public abstract double calcolaPerimetro();
+        public abstract double calcolaArea();
 
     }
 }
